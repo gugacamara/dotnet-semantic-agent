@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SemanticAgent.API/SemanticAgent.API.csproj" />
+  <Project Path="SemanticAgent.Application/SemanticAgent.Application.csproj" />
+  <Project Path="SemanticAgent.Domain/SemanticAgent.Domain.csproj" />
+  <Project Path="SemanticAgent.Infrastructure/SemanticAgent.Infrastructure.csproj" />
+</Solution>
